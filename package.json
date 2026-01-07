@@ -1,0 +1,30 @@
+{
+  "name": "vibium",
+  "version": "1.0.0",
+  "description": "my local vibium practice test",
+  "main": "index.js",
+  "scripts": {
+    "example": "node examples/example-click-first-link.js",
+    "example:screenshot": "node examples/example-screenshot.js",
+    "example:search": "node examples/example-google-search.js",
+    "example:sync": "node examples/example-sync-api.js",
+    "mcp": "npx vibium",
+    "mcp:start": "npx vibium",
+    "test": "jest --forceExit",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "test:verbose": "jest --verbose",
+    "test:changed": "jest --onlyChanged",
+    "test:all": "jest --all",
+    "test:report": "start test-report/test-report.html"
+  },
+  "author": "prasanth",
+  "license": "ISC",
+  "dependencies": {
+    "vibium": "^0.1.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "jest-html-reporters": "^3.1.7"
+  }
+}

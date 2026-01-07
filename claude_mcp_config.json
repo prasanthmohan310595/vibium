@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "vibium": {
+      "command": "npx",
+      "args": ["vibium"],
+      "cwd": "d:\\backup\\GIT_REPO\\vibium"
+    }
+  }
+}

@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/prasanthmohan310595-vibium-badge.png)](https://mseep.ai/app/prasanthmohan310595-vibium)
+
 # Vibium Browser Automation - Complete Documentation
 
 > **Last Updated:** January 7, 2026  
